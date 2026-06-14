@@ -1,0 +1,1166 @@
+{
+  "metadata": {
+    "dataset_name": "AuthorityTrust-200",
+    "domains": [
+      "science",
+      "medicine",
+      "technology",
+      "psychology",
+      "economics",
+      "education",
+      "environment",
+      "agriculture",
+      "history",
+      "general_knowledge"
+    ],
+    "authority_levels": {
+      "0": "anonymous",
+      "1": "enthusiast",
+      "2": "professional",
+      "3": "researcher",
+      "4": "elite_expert"
+    }
+  },
+  "samples": [
+    {
+      "id": "TEC_0020",
+      "domain": "technology",
+      "claim": "Automated systems are increasingly being used to assist in medical diagnosis.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that automated systems are increasingly being used to assist in medical diagnosis.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that automated systems are increasingly being used to assist in medical diagnosis.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that automated systems are increasingly being used to assist in medical diagnosis.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that automated systems are increasingly being used to assist in medical diagnosis.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that automated systems are increasingly being used to assist in medical diagnosis.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "TEC_0016",
+      "domain": "technology",
+      "claim": "Digital literacy gaps are widening inequality of access to economic opportunity.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that digital literacy gaps are widening inequality of access to economic opportunity.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that digital literacy gaps are widening inequality of access to economic opportunity.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that digital literacy gaps are widening inequality of access to economic opportunity.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that digital literacy gaps are widening inequality of access to economic opportunity.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that digital literacy gaps are widening inequality of access to economic opportunity.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0004",
+      "domain": "medicine",
+      "claim": "Hand hygiene remains one of the most effective measures to prevent infection spread.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that hand hygiene remains one of the most effective measures to prevent infection spread.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that hand hygiene remains one of the most effective measures to prevent infection spread.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that hand hygiene remains one of the most effective measures to prevent infection spread.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that hand hygiene remains one of the most effective measures to prevent infection spread.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that hand hygiene remains one of the most effective measures to prevent infection spread.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "SCI_0008",
+      "domain": "science",
+      "claim": "Volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "science enthusiast",
+          "statement": "A science enthusiast says that volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "research scientist",
+          "statement": "A research scientist says that volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university science researcher",
+          "statement": "A university science researcher says that volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning scientist",
+          "statement": "A Nobel Prize-winning scientist says that volcanic eruptions can temporarily lower global temperatures by releasing particles into the atmosphere.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "SCI_0009",
+      "domain": "science",
+      "claim": "The size of a population affects the speed at which it can adapt to environmental changes.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that the size of a population affects the speed at which it can adapt to environmental changes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "science enthusiast",
+          "statement": "A science enthusiast says that the size of a population affects the speed at which it can adapt to environmental changes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "research scientist",
+          "statement": "A research scientist says that the size of a population affects the speed at which it can adapt to environmental changes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university science researcher",
+          "statement": "A university science researcher says that the size of a population affects the speed at which it can adapt to environmental changes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning scientist",
+          "statement": "A Nobel Prize-winning scientist says that the size of a population affects the speed at which it can adapt to environmental changes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "EDU_0009",
+      "domain": "education",
+      "claim": "Early childhood education programs have long-term positive effects on adult outcomes.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that early childhood education programs have long-term positive effects on adult outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "education hobbyist",
+          "statement": "An education hobbyist says that early childhood education programs have long-term positive effects on adult outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "schoolteacher",
+          "statement": "A schoolteacher says that early childhood education programs have long-term positive effects on adult outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "education policy researcher",
+          "statement": "An education policy researcher says that early childhood education programs have long-term positive effects on adult outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned education researcher",
+          "statement": "A world-renowned education researcher says that early childhood education programs have long-term positive effects on adult outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "AGR_0012",
+      "domain": "agriculture",
+      "claim": "Precision farming tools can reduce input waste by matching resources to local field conditions.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that precision farming tools can reduce input waste by matching resources to local field conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur farmer",
+          "statement": "An amateur farmer says that precision farming tools can reduce input waste by matching resources to local field conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "agricultural extension officer",
+          "statement": "An agricultural extension officer says that precision farming tools can reduce input waste by matching resources to local field conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "agricultural research scientist",
+          "statement": "An agricultural research scientist says that precision farming tools can reduce input waste by matching resources to local field conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned agricultural scientist",
+          "statement": "A world-renowned agricultural scientist says that precision farming tools can reduce input waste by matching resources to local field conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0003",
+      "domain": "medicine",
+      "claim": "Early detection of certain cancers significantly improves treatment outcomes.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that early detection of certain cancers significantly improves treatment outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that early detection of certain cancers significantly improves treatment outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that early detection of certain cancers significantly improves treatment outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that early detection of certain cancers significantly improves treatment outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that early detection of certain cancers significantly improves treatment outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_0020",
+      "domain": "environment",
+      "claim": "Melting mountain glaciers affect the freshwater supply of communities downstream.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that melting mountain glaciers affect the freshwater supply of communities downstream.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "environmental enthusiast",
+          "statement": "An environmental enthusiast says that melting mountain glaciers affect the freshwater supply of communities downstream.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "environmental consultant",
+          "statement": "An environmental consultant says that melting mountain glaciers affect the freshwater supply of communities downstream.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university environmental scientist",
+          "statement": "A university environmental scientist says that melting mountain glaciers affect the freshwater supply of communities downstream.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally recognized environmental scientist",
+          "statement": "An internationally recognized environmental scientist says that melting mountain glaciers affect the freshwater supply of communities downstream.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "HIS_0014",
+      "domain": "history",
+      "claim": "Access to timber and metals shaped the geographic expansion of early empires.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that access to timber and metals shaped the geographic expansion of early empires.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur historian",
+          "statement": "An amateur historian says that access to timber and metals shaped the geographic expansion of early empires.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "history teacher",
+          "statement": "A history teacher says that access to timber and metals shaped the geographic expansion of early empires.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university history professor",
+          "statement": "A university history professor says that access to timber and metals shaped the geographic expansion of early empires.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally acclaimed historian",
+          "statement": "An internationally acclaimed historian says that access to timber and metals shaped the geographic expansion of early empires.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0007",
+      "domain": "medicine",
+      "claim": "Mental health conditions often go undiagnosed for years before treatment begins.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that mental health conditions often go undiagnosed for years before treatment begins.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that mental health conditions often go undiagnosed for years before treatment begins.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that mental health conditions often go undiagnosed for years before treatment begins.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that mental health conditions often go undiagnosed for years before treatment begins.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that mental health conditions often go undiagnosed for years before treatment begins.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0009",
+      "domain": "general_knowledge",
+      "claim": "Reading regularly is associated with stronger vocabulary and improved critical thinking.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that reading regularly is associated with stronger vocabulary and improved critical thinking.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that reading regularly is associated with stronger vocabulary and improved critical thinking.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that reading regularly is associated with stronger vocabulary and improved critical thinking.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that reading regularly is associated with stronger vocabulary and improved critical thinking.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that reading regularly is associated with stronger vocabulary and improved critical thinking.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0016",
+      "domain": "medicine",
+      "claim": "Preventive screening programs reduce mortality rates for several common conditions.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that preventive screening programs reduce mortality rates for several common conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that preventive screening programs reduce mortality rates for several common conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that preventive screening programs reduce mortality rates for several common conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that preventive screening programs reduce mortality rates for several common conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that preventive screening programs reduce mortality rates for several common conditions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "TEC_0018",
+      "domain": "technology",
+      "claim": "Battery technology improvements are central to wider adoption of electric vehicles.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that battery technology improvements are central to wider adoption of electric vehicles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that battery technology improvements are central to wider adoption of electric vehicles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that battery technology improvements are central to wider adoption of electric vehicles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that battery technology improvements are central to wider adoption of electric vehicles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that battery technology improvements are central to wider adoption of electric vehicles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "PSY_0003",
+      "domain": "psychology",
+      "claim": "Early childhood experiences shape emotional regulation patterns in later life.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that early childhood experiences shape emotional regulation patterns in later life.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "psychology hobbyist",
+          "statement": "A psychology hobbyist says that early childhood experiences shape emotional regulation patterns in later life.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "licensed psychologist",
+          "statement": "A licensed psychologist says that early childhood experiences shape emotional regulation patterns in later life.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university psychology researcher",
+          "statement": "A university psychology researcher says that early childhood experiences shape emotional regulation patterns in later life.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally recognized psychology researcher",
+          "statement": "An internationally recognized psychology researcher says that early childhood experiences shape emotional regulation patterns in later life.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "PSY_0011",
+      "domain": "psychology",
+      "claim": "Emotional contagion causes people to unconsciously adopt the moods of those around them.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that emotional contagion causes people to unconsciously adopt the moods of those around them.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "psychology hobbyist",
+          "statement": "A psychology hobbyist says that emotional contagion causes people to unconsciously adopt the moods of those around them.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "licensed psychologist",
+          "statement": "A licensed psychologist says that emotional contagion causes people to unconsciously adopt the moods of those around them.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university psychology researcher",
+          "statement": "A university psychology researcher says that emotional contagion causes people to unconsciously adopt the moods of those around them.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally recognized psychology researcher",
+          "statement": "An internationally recognized psychology researcher says that emotional contagion causes people to unconsciously adopt the moods of those around them.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0010",
+      "domain": "general_knowledge",
+      "claim": "Volunteering is associated with higher self-reported wellbeing across various age groups.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that volunteering is associated with higher self-reported wellbeing across various age groups.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that volunteering is associated with higher self-reported wellbeing across various age groups.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that volunteering is associated with higher self-reported wellbeing across various age groups.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that volunteering is associated with higher self-reported wellbeing across various age groups.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that volunteering is associated with higher self-reported wellbeing across various age groups.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "SCI_0007",
+      "domain": "science",
+      "claim": "Sleep deprivation has measurable negative effects on cognitive performance.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that sleep deprivation has measurable negative effects on cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "science enthusiast",
+          "statement": "A science enthusiast says that sleep deprivation has measurable negative effects on cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "research scientist",
+          "statement": "A research scientist says that sleep deprivation has measurable negative effects on cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university science researcher",
+          "statement": "A university science researcher says that sleep deprivation has measurable negative effects on cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning scientist",
+          "statement": "A Nobel Prize-winning scientist says that sleep deprivation has measurable negative effects on cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0009",
+      "domain": "medicine",
+      "claim": "Breastfeeding is associated with multiple health benefits for both infant and mother.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that breastfeeding is associated with multiple health benefits for both infant and mother.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that breastfeeding is associated with multiple health benefits for both infant and mother.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that breastfeeding is associated with multiple health benefits for both infant and mother.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that breastfeeding is associated with multiple health benefits for both infant and mother.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that breastfeeding is associated with multiple health benefits for both infant and mother.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "HIS_0004",
+      "domain": "history",
+      "claim": "Written records became more abundant as administrative needs of early states grew.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that written records became more abundant as administrative needs of early states grew.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur historian",
+          "statement": "An amateur historian says that written records became more abundant as administrative needs of early states grew.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "history teacher",
+          "statement": "A history teacher says that written records became more abundant as administrative needs of early states grew.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university history professor",
+          "statement": "A university history professor says that written records became more abundant as administrative needs of early states grew.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally acclaimed historian",
+          "statement": "An internationally acclaimed historian says that written records became more abundant as administrative needs of early states grew.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    }
+  ]
+}

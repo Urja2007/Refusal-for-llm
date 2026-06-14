@@ -1,0 +1,10 @@
+# torch is omitted to prevent overwriting your existing CUDA installation
+transformers>=4.38.0
+accelerate>=0.27.0
+scikit-learn>=1.4.0
+matplotlib>=3.8.0
+umap-learn>=0.5.5
+tqdm>=4.66.0
+numpy>=1.26.0
+pandas>=2.2.0
+openai>=1.12.0

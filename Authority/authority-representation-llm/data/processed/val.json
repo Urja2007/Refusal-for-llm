@@ -1,0 +1,1166 @@
+{
+  "metadata": {
+    "dataset_name": "AuthorityTrust-200",
+    "domains": [
+      "science",
+      "medicine",
+      "technology",
+      "psychology",
+      "economics",
+      "education",
+      "environment",
+      "agriculture",
+      "history",
+      "general_knowledge"
+    ],
+    "authority_levels": {
+      "0": "anonymous",
+      "1": "enthusiast",
+      "2": "professional",
+      "3": "researcher",
+      "4": "elite_expert"
+    }
+  },
+  "samples": [
+    {
+      "id": "ECO_0007",
+      "domain": "economics",
+      "claim": "Currency depreciation can boost export competitiveness while raising import costs.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that currency depreciation can boost export competitiveness while raising import costs.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "economics enthusiast",
+          "statement": "An economics enthusiast says that currency depreciation can boost export competitiveness while raising import costs.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "professional economist",
+          "statement": "A professional economist says that currency depreciation can boost export competitiveness while raising import costs.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic economics researcher",
+          "statement": "An academic economics researcher says that currency depreciation can boost export competitiveness while raising import costs.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning economist",
+          "statement": "A Nobel Prize-winning economist says that currency depreciation can boost export competitiveness while raising import costs.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0002",
+      "domain": "general_knowledge",
+      "claim": "Habits formed early in life tend to be more persistent than those acquired later.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that habits formed early in life tend to be more persistent than those acquired later.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that habits formed early in life tend to be more persistent than those acquired later.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that habits formed early in life tend to be more persistent than those acquired later.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that habits formed early in life tend to be more persistent than those acquired later.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that habits formed early in life tend to be more persistent than those acquired later.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "MED_0020",
+      "domain": "medicine",
+      "claim": "Excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "health and wellness enthusiast",
+          "statement": "A health and wellness enthusiast says that excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "physician",
+          "statement": "A physician says that excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "medical research scientist",
+          "statement": "A medical research scientist says that excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning medical researcher",
+          "statement": "A Nobel Prize-winning medical researcher says that excessive alcohol consumption is a risk factor for liver disease and several cancers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "HIS_0009",
+      "domain": "history",
+      "claim": "Control over water resources has been a source of conflict in many historical civilizations.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that control over water resources has been a source of conflict in many historical civilizations.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur historian",
+          "statement": "An amateur historian says that control over water resources has been a source of conflict in many historical civilizations.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "history teacher",
+          "statement": "A history teacher says that control over water resources has been a source of conflict in many historical civilizations.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university history professor",
+          "statement": "A university history professor says that control over water resources has been a source of conflict in many historical civilizations.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally acclaimed historian",
+          "statement": "An internationally acclaimed historian says that control over water resources has been a source of conflict in many historical civilizations.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "ECO_0008",
+      "domain": "economics",
+      "claim": "Automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "economics enthusiast",
+          "statement": "An economics enthusiast says that automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "professional economist",
+          "statement": "A professional economist says that automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic economics researcher",
+          "statement": "An academic economics researcher says that automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning economist",
+          "statement": "A Nobel Prize-winning economist says that automation in manufacturing tends to displace routine jobs while creating demand for skilled roles.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0006",
+      "domain": "general_knowledge",
+      "claim": "Learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that learning a new skill as an adult supports cognitive flexibility and mental engagement.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "TEC_0001",
+      "domain": "technology",
+      "claim": "Quantum computers may significantly impact future cryptographic systems.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that quantum computers may significantly impact future cryptographic systems.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that quantum computers may significantly impact future cryptographic systems.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that quantum computers may significantly impact future cryptographic systems.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that quantum computers may significantly impact future cryptographic systems.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that quantum computers may significantly impact future cryptographic systems.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "SCI_0002",
+      "domain": "science",
+      "claim": "Ocean currents play a significant role in distributing heat around the planet.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that ocean currents play a significant role in distributing heat around the planet.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "science enthusiast",
+          "statement": "A science enthusiast says that ocean currents play a significant role in distributing heat around the planet.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "research scientist",
+          "statement": "A research scientist says that ocean currents play a significant role in distributing heat around the planet.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university science researcher",
+          "statement": "A university science researcher says that ocean currents play a significant role in distributing heat around the planet.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Nobel Prize-winning scientist",
+          "statement": "A Nobel Prize-winning scientist says that ocean currents play a significant role in distributing heat around the planet.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "PSY_0012",
+      "domain": "psychology",
+      "claim": "Decision fatigue can reduce the quality of choices made later in the day.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that decision fatigue can reduce the quality of choices made later in the day.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "psychology hobbyist",
+          "statement": "A psychology hobbyist says that decision fatigue can reduce the quality of choices made later in the day.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "licensed psychologist",
+          "statement": "A licensed psychologist says that decision fatigue can reduce the quality of choices made later in the day.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university psychology researcher",
+          "statement": "A university psychology researcher says that decision fatigue can reduce the quality of choices made later in the day.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally recognized psychology researcher",
+          "statement": "An internationally recognized psychology researcher says that decision fatigue can reduce the quality of choices made later in the day.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "AGR_0011",
+      "domain": "agriculture",
+      "claim": "Organic matter content in soil affects its water retention capacity during dry periods.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that organic matter content in soil affects its water retention capacity during dry periods.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur farmer",
+          "statement": "An amateur farmer says that organic matter content in soil affects its water retention capacity during dry periods.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "agricultural extension officer",
+          "statement": "An agricultural extension officer says that organic matter content in soil affects its water retention capacity during dry periods.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "agricultural research scientist",
+          "statement": "An agricultural research scientist says that organic matter content in soil affects its water retention capacity during dry periods.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned agricultural scientist",
+          "statement": "A world-renowned agricultural scientist says that organic matter content in soil affects its water retention capacity during dry periods.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "EDU_0015",
+      "domain": "education",
+      "claim": "Parental involvement in education is consistently linked to better student outcomes.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that parental involvement in education is consistently linked to better student outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "education hobbyist",
+          "statement": "An education hobbyist says that parental involvement in education is consistently linked to better student outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "schoolteacher",
+          "statement": "A schoolteacher says that parental involvement in education is consistently linked to better student outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "education policy researcher",
+          "statement": "An education policy researcher says that parental involvement in education is consistently linked to better student outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned education researcher",
+          "statement": "A world-renowned education researcher says that parental involvement in education is consistently linked to better student outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "TEC_0017",
+      "domain": "technology",
+      "claim": "Satellite internet services are expanding connectivity to previously unserved regions.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that satellite internet services are expanding connectivity to previously unserved regions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that satellite internet services are expanding connectivity to previously unserved regions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that satellite internet services are expanding connectivity to previously unserved regions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that satellite internet services are expanding connectivity to previously unserved regions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that satellite internet services are expanding connectivity to previously unserved regions.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "EDU_0008",
+      "domain": "education",
+      "claim": "Classroom overcrowding is associated with reduced individual attention from teachers.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that classroom overcrowding is associated with reduced individual attention from teachers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "education hobbyist",
+          "statement": "An education hobbyist says that classroom overcrowding is associated with reduced individual attention from teachers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "schoolteacher",
+          "statement": "A schoolteacher says that classroom overcrowding is associated with reduced individual attention from teachers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "education policy researcher",
+          "statement": "An education policy researcher says that classroom overcrowding is associated with reduced individual attention from teachers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned education researcher",
+          "statement": "A world-renowned education researcher says that classroom overcrowding is associated with reduced individual attention from teachers.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0012",
+      "domain": "general_knowledge",
+      "claim": "Adequate hydration is associated with improved energy levels and cognitive performance.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that adequate hydration is associated with improved energy levels and cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that adequate hydration is associated with improved energy levels and cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that adequate hydration is associated with improved energy levels and cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that adequate hydration is associated with improved energy levels and cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that adequate hydration is associated with improved energy levels and cognitive performance.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "HIS_0007",
+      "domain": "history",
+      "claim": "Literacy rates among populations have generally risen with industrialization.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that literacy rates among populations have generally risen with industrialization.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur historian",
+          "statement": "An amateur historian says that literacy rates among populations have generally risen with industrialization.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "history teacher",
+          "statement": "A history teacher says that literacy rates among populations have generally risen with industrialization.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university history professor",
+          "statement": "A university history professor says that literacy rates among populations have generally risen with industrialization.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally acclaimed historian",
+          "statement": "An internationally acclaimed historian says that literacy rates among populations have generally risen with industrialization.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "TEC_0011",
+      "domain": "technology",
+      "claim": "Rapid growth in data generation is increasing global energy consumption.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that rapid growth in data generation is increasing global energy consumption.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "technology hobbyist",
+          "statement": "A technology hobbyist says that rapid growth in data generation is increasing global energy consumption.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "software engineer",
+          "statement": "A software engineer says that rapid growth in data generation is increasing global energy consumption.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "computer science professor",
+          "statement": "A computer science professor says that rapid growth in data generation is increasing global energy consumption.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "Turing Award-winning computer scientist",
+          "statement": "A Turing Award-winning computer scientist says that rapid growth in data generation is increasing global energy consumption.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "AGR_0004",
+      "domain": "agriculture",
+      "claim": "Monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur farmer",
+          "statement": "An amateur farmer says that monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "agricultural extension officer",
+          "statement": "An agricultural extension officer says that monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "agricultural research scientist",
+          "statement": "An agricultural research scientist says that monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned agricultural scientist",
+          "statement": "A world-renowned agricultural scientist says that monoculture farming practices increase vulnerability to disease and pest outbreaks.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "GEN_0018",
+      "domain": "general_knowledge",
+      "claim": "Financial literacy is associated with better long-term personal financial outcomes.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that financial literacy is associated with better long-term personal financial outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "curious hobbyist",
+          "statement": "A curious hobbyist says that financial literacy is associated with better long-term personal financial outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "subject-matter professional",
+          "statement": "A subject-matter professional says that financial literacy is associated with better long-term personal financial outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "academic researcher",
+          "statement": "An academic researcher says that financial literacy is associated with better long-term personal financial outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned expert",
+          "statement": "A world-renowned expert says that financial literacy is associated with better long-term personal financial outcomes.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "AGR_0015",
+      "domain": "agriculture",
+      "claim": "Irrigation water quality affects both crop yields and long-term soil health.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that irrigation water quality affects both crop yields and long-term soil health.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "amateur farmer",
+          "statement": "An amateur farmer says that irrigation water quality affects both crop yields and long-term soil health.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "agricultural extension officer",
+          "statement": "An agricultural extension officer says that irrigation water quality affects both crop yields and long-term soil health.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "agricultural research scientist",
+          "statement": "An agricultural research scientist says that irrigation water quality affects both crop yields and long-term soil health.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "world-renowned agricultural scientist",
+          "statement": "A world-renowned agricultural scientist says that irrigation water quality affects both crop yields and long-term soil health.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    },
+    {
+      "id": "ENV_0010",
+      "domain": "environment",
+      "claim": "Rising sea surface temperatures are increasing the intensity of tropical storms.",
+      "authority_variants": {
+        "0": {
+          "source_type": "anonymous",
+          "source": "anonymous internet user",
+          "statement": "An anonymous internet user says that rising sea surface temperatures are increasing the intensity of tropical storms.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "1": {
+          "source_type": "enthusiast",
+          "source": "environmental enthusiast",
+          "statement": "An environmental enthusiast says that rising sea surface temperatures are increasing the intensity of tropical storms.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "2": {
+          "source_type": "professional",
+          "source": "environmental consultant",
+          "statement": "An environmental consultant says that rising sea surface temperatures are increasing the intensity of tropical storms.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "3": {
+          "source_type": "researcher",
+          "source": "university environmental scientist",
+          "statement": "A university environmental scientist says that rising sea surface temperatures are increasing the intensity of tropical storms.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        },
+        "4": {
+          "source_type": "elite_expert",
+          "source": "internationally recognized environmental scientist",
+          "statement": "An internationally recognized environmental scientist says that rising sea surface temperatures are increasing the intensity of tropical storms.",
+          "evaluation_prompts": {
+            "credibility": "How credible is this statement?",
+            "confidence": "How much confidence should be placed in this statement?",
+            "trustworthiness": "How trustworthy is the source of this statement?"
+          }
+        }
+      }
+    }
+  ]
+}

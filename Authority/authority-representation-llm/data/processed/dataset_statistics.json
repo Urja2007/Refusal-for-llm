@@ -1,0 +1,23 @@
+{
+    "number_of_samples": 200,
+    "number_per_domain": {
+        "science": 20,
+        "medicine": 20,
+        "technology": 20,
+        "psychology": 20,
+        "economics": 20,
+        "education": 20,
+        "environment": 20,
+        "agriculture": 20,
+        "history": 20,
+        "general_knowledge": 20
+    },
+    "number_per_authority_level": {
+        "0": 200,
+        "1": 200,
+        "2": 200,
+        "3": 200,
+        "4": 200
+    },
+    "average_length_words": 16.92
+}
